@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Dynamic Diagram Flow
 
 This is a React application that lets you create and edit interactive flow diagrams (like process flows, mind maps, or network diagrams) using the React Flow library. It's built with modern React (version 19) and uses Vite for fast development.
@@ -41,3 +42,7 @@ When you run the app, it loads the sample data, shows the diagram, and lets you 
 - **Context API**: For sharing data between components without passing props everywhere.
 
 This is a beginner-friendly project to learn React, state management, and interactive libraries. Have fun building diagrams!
+=======
+# dynamic-diagram-flow
+Dynamic Diagram Flow — React + React Flow app that renders editable diagrams from JSON metadata (add/edit/delete nodes &amp; edges, import/export).
+>>>>>>> 4c606c71788324b463f0f77174a7cf8b29903274
