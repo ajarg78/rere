@@ -40,8 +40,6 @@ When you run the app, it loads the sample data, shows the diagram, and lets you 
 - **React Flow (@xyflow/react)**: The library that handles the diagram drawing and interactions.
 - **Vite**: For quick development and building.
 - **Context API**: For sharing data between components without passing props everywhere.
-
-This is a beginner-friendly project to learn React, state management, and interactive libraries. Have fun building diagrams!
 =======
 # dynamic-diagram-flow
 Dynamic Diagram Flow — React + React Flow app that renders editable diagrams from JSON metadata (add/edit/delete nodes &amp; edges, import/export).
